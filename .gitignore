@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+
+artifacts/
+logs/
+
+.ipynb_checkpoints/
+
+.envpip install -e .
