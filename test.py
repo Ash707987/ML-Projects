@@ -1,35 +1,28 @@
-from src.components.data_ingestion import DataIngestion
-from src.components.data_transformation import DataTransformation
-from src.components.model_trainer import ModelTrainer
-
-obj = DataIngestion()
-
-train_path, test_path = (
-    obj.initiate_data_ingestion()
+from src.pipeline.predict_pipeline import (
+    PredictPipeline,
+    CustomData
 )
 
-data_transformation = (
-    DataTransformation()
+data = CustomData(
+    gender="female",
+    race_ethnicity="group B",
+    parental_level_of_education="bachelor's degree",
+    lunch="standard",
+    test_preparation_course="none",
+    reading_score=72,
+    writing_score=74
 )
 
-train_arr, test_arr, _ = (
-    data_transformation
-    .initiate_data_transformation(
-        train_path,
-        test_path
-    )
+pred_df = data.get_data_as_dataframe()
+
+print(pred_df)
+
+predict_pipeline = PredictPipeline()
+
+result = predict_pipeline.predict(
+    pred_df
 )
 
-model_trainer = (
-    ModelTrainer()
+print(
+    f"Predicted Math Score: {result[0]}"
 )
-
-score = (
-    model_trainer
-    .initiate_model_trainer(
-        train_arr,
-        test_arr
-    )
-)
-
-print(f"Final R2 Score: {score}")
