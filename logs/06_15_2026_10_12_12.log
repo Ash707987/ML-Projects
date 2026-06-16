@@ -1,0 +1,10 @@
+[ 2026-06-15 10:12:12,507 ] 26 root - INFO - Entered the data ingestion method
+[ 2026-06-15 10:12:12,517 ] 37 root - INFO - Read dataset as dataframe
+[ 2026-06-15 10:12:12,527 ] 52 root - INFO - Raw dataset saved in artifacts folder
+[ 2026-06-15 10:12:12,532 ] 60 root - INFO - Train test split completed
+[ 2026-06-15 10:12:12,543 ] 74 root - INFO - Train and test datasets saved
+[ 2026-06-15 10:12:12,588 ] 123 root - INFO - Read train and test data completed
+[ 2026-06-15 10:12:12,591 ] 83 root - INFO - Numerical columns scaling completed
+[ 2026-06-15 10:12:12,591 ] 87 root - INFO - Categorical columns encoding completed
+[ 2026-06-15 10:12:12,659 ] 171 root - INFO - Applying preprocessing object on training and testing datasets
+[ 2026-06-15 10:12:12,667 ] 180 root - INFO - Preprocessor object saved

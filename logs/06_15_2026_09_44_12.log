@@ -1,0 +1,5 @@
+[ 2026-06-15 09:44:12,622 ] 26 root - INFO - Entered the data ingestion method
+[ 2026-06-15 09:44:12,647 ] 37 root - INFO - Read dataset as dataframe
+[ 2026-06-15 09:44:12,661 ] 52 root - INFO - Raw dataset saved in artifacts folder
+[ 2026-06-15 09:44:12,665 ] 60 root - INFO - Train test split completed
+[ 2026-06-15 09:44:12,675 ] 74 root - INFO - Train and test datasets saved
